@@ -25,8 +25,17 @@
 - অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিংয়ের প্রেক্ষিতে অবজেক্ট ইনস্ট্যান্স দিয়ে একে একে অবজেক্ট তৈরি করার ধারণা অনুশীলন করুন.
 
 #### লেসন টাস্ক 4
-* object constructor ব্যবহার করে একটি function-এর নাম ধরে কীভাবে object তৈরি করা হয় তা ব্যাখ্যা করো।
-this keyword ব্যবহার করে firstName, lastName, age এবং isBangladeshi property কীভাবে assign করতে হয় তা লিখে দেখাও।
-* getName নামে একটি method তৈরি করে সেটি কীভাবে "my name is" দিয়ে return করে তা অনুশীলন করো।
-* object-এর instance তৈরি করে সেই instance থেকে firstName, lastName এবং age property কীভাবে access করা যায় তা দেখাও।
-* object তৈরি করার তিনটি উপায়—object literal, instance এবং constructor—তুলনা করে একটি সংক্ষিপ্ত নোট লেখো।
+
+- object constructor ব্যবহার করে একটি function-এর নাম ধরে কীভাবে object তৈরি করা হয় তা ব্যাখ্যা করো।
+  this keyword ব্যবহার করে firstName, lastName, age এবং isBangladeshi property কীভাবে assign করতে হয় তা লিখে দেখাও।
+- getName নামে একটি method তৈরি করে সেটি কীভাবে "my name is" দিয়ে return করে তা অনুশীলন করো।
+- object-এর instance তৈরি করে সেই instance থেকে firstName, lastName এবং age property কীভাবে access করা যায় তা দেখাও।
+- object তৈরি করার তিনটি উপায়—object literal, instance এবং constructor—তুলনা করে একটি সংক্ষিপ্ত নোট লেখো।
+
+#### লেসন টাস্ক 5
+
+- অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিংয়ে object এবং class-এর সম্পর্ক নিজের ভাষায় ব্যাখ্যা করুন।
+- ক্লাসকে কেন ব্লুপ্রিন্ট বলা হয়, তা ভিডিওর উদাহরণ অনুযায়ী লিখুন।
+- একটি object থেকে first name এবং last name কীভাবে access করা যায়, তা শনাক্ত করুন।
+- variable এবং data type-এর মধ্যে মৌলিক সম্পর্কটি ভিডিও থেকে বুঝে নিন।
+- full name তৈরির জন্য function কীভাবে ব্যবহার হতে পারে, তা সংক্ষেপে লিখুন।

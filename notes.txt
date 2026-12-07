@@ -2,3 +2,4 @@
 2. object litaral
 3. object instance
 4. object constructor
+5. class, variable, function and object details
