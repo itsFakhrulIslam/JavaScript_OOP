@@ -1,0 +1,4 @@
+1. what is object oriented programing 
+2. object litaral
+3. object instance
+4. object constructor

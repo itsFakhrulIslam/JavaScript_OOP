@@ -23,3 +23,10 @@
 - ফাংশন ব্যবহার করে অবজেক্ট থেকে সম্পূর্ণ নামের আউটপুট দেখান।
 - একটি অবজেক্টের প্রপার্টি ও ফাংশন একসাথে ব্যবহার করে ফলাফল বের করুন।
 - অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিংয়ের প্রেক্ষিতে অবজেক্ট ইনস্ট্যান্স দিয়ে একে একে অবজেক্ট তৈরি করার ধারণা অনুশীলন করুন.
+
+#### লেসন টাস্ক 4
+* object constructor ব্যবহার করে একটি function-এর নাম ধরে কীভাবে object তৈরি করা হয় তা ব্যাখ্যা করো।
+this keyword ব্যবহার করে firstName, lastName, age এবং isBangladeshi property কীভাবে assign করতে হয় তা লিখে দেখাও।
+* getName নামে একটি method তৈরি করে সেটি কীভাবে "my name is" দিয়ে return করে তা অনুশীলন করো।
+* object-এর instance তৈরি করে সেই instance থেকে firstName, lastName এবং age property কীভাবে access করা যায় তা দেখাও।
+* object তৈরি করার তিনটি উপায়—object literal, instance এবং constructor—তুলনা করে একটি সংক্ষিপ্ত নোট লেখো।
