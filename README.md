@@ -63,3 +63,11 @@
 - num1 এবং num2 ভেরিয়েবলে যথাক্রমে 10 ও 20 মান বসালে কীভাবে 30 আউটপুট আসে তা বোঝাও।
 - কনসোলে 30 দেখানোর জন্য কনস্ট্রাক্টরের ভিতরে কোন ধাপগুলো ঘটে তা ধারাবাহিকভাবে লেখো।
 - একটি উদাহরণে object argument, parameter receipt, এবং final output—এই তিনটি অংশ আলাদা করে চিহ্নিত করো।
+
+#### লেসন টাস্ক 9
+
+- constructor-এর মাধ্যমে ক্লাসের property runtime-এ কীভাবে পরিবর্তন করা যায় তা ব্যাখ্যা করুন।
+- namewan এবং nametwo property-সহ একটি simple class ও addTonumber method কীভাবে কাজ করে তা লিখুন।
+- object তৈরি করার সময় 450 এবং 550 parameter পাঠালে কীভাবে property মান বদলে যায় তা দেখান।
+- constructor-এর আগে ও পরে addTonumber method call করলে কীভাবে output 30 থেকে 1000 হয় তা তুলনা করুন।
+- debugging breakpoint ব্যবহার করে object creation, constructor assignment, এবং final যোগফল কীভাবে পর্যবেক্ষণ করা যায় তা অনুশীলন করুন।
