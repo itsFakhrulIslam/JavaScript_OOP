@@ -47,3 +47,10 @@
 - কেন কোনো ক্লাসকে একাধিকবার ডিক্লেয়ার করা যায় না তা সংক্ষেপে ব্যাখ্যা করুন।
 - ক্লাস এক্সপ্রেশন শব্দটির সঙ্গে ভিডিওর আলোচনার সম্পর্ক একটি বাক্যে লিখুন।
 - একটি ছোট উদাহরণ দিয়ে দেখান কীভাবে রি-ডিক্লেয়ার করলে প্রোগ্রামে সমস্যা হতে পারে।
+
+#### লেসন টাস্ক 7
+- একটি class-এর ভেতরে ঠিক constructor নামে method লিখে সেটি constructor method হিসেবে চিহ্নিত করো।
+- একটি object create করার পর constructor method যে স্বয়ংক্রিয়ভাবে execute হয়, তা console log দিয়ে দেখাও।
+- constructor method-এ parameter নিয়ে কাজ করার একটি উদাহরণ তৈরি করো।
+- constructor method কেন কোনো value return করতে পারে না, তা নিজের ভাষায় ব্যাখ্যা করো।
+- Person class-এর object তৈরি করে output-এ "I am a constructor" দেখিয়ে constructor fire হচ্ছে কি না যাচাই করো।
