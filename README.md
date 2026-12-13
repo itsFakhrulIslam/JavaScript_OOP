@@ -71,3 +71,11 @@
 - object তৈরি করার সময় 450 এবং 550 parameter পাঠালে কীভাবে property মান বদলে যায় তা দেখান।
 - constructor-এর আগে ও পরে addTonumber method call করলে কীভাবে output 30 থেকে 1000 হয় তা তুলনা করুন।
 - debugging breakpoint ব্যবহার করে object creation, constructor assignment, এবং final যোগফল কীভাবে পর্যবেক্ষণ করা যায় তা অনুশীলন করুন।
+
+#### লেসন টাস্ক 10
+
+- getter এবং setter-এর সংজ্ঞা নিজের ভাষায় লিখে ব্যাখ্যা করো যে set ও get কী করে।
+- একটি product class-এর জন্য setPrice নামের একটি setter method কীভাবে property set করে তা লিখে দেখাও।
+- কেন setter method-এ value parameter লাগে কিন্তু getter method-এ লাগে না, তা ব্যাখ্যা করো।
+- product object তৈরি করার পর প্রথমে কেন ফাঁকা object পাওয়া যায়, তা ব্যাখ্যা করো।
+- setPrice দিয়ে price সেট করার পর getPrice call করলে কী output আসবে, তা নির্ণয় করো।
